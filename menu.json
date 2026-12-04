@@ -1,26 +1,26 @@
 {
   "source": "https://www.glasir.fo/um-skulan/kantinan-a-glasi/",
-  "updated_at": "2026-12-04T09:56:27Z",
+  "updated_at": "2026-12-04T19:09:39Z",
   "days": [
     {
       "day": "Mánadag",
-      "dish": "Høsnagrýturættur við rísi (glutenfríur valmøguleiki)"
+      "dish": "Høsnalør við rísi og karrysós (glutenfríur valmøguleiki)"
     },
     {
       "day": "Týsdag",
-      "dish": "Dunnulør við brúnkaðum eplum, sós og reyðkáli (glutenfríur valmøguleiki)"
+      "dish": "Dampa hýsa við súltaðum reyðleyki, kaperssmøri og eplum (glutenfríur valmøguleiki)"
     },
     {
       "day": "Mikudag",
-      "dish": "Bakaður laksur við salati og urtradressingi"
+      "dish": "Pastafat við breyði"
     },
     {
       "day": "Hósdag",
-      "dish": "Hakkibúffur og kjøtfrikadellur við rómaeplum og sós (glutenfríur valmøguleiki)"
+      "dish": "Wrap við dunnu og kebab"
     },
     {
       "day": "Fríggjadag",
-      "dish": "Pulled pork burgari (glutenfríur valmøguleiki)"
+      "dish": "Kodilettur við sós og eplum (glutenfríur valmøguleiki)"
     }
   ]
 }
